@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Rock Paper Scissors · Counter-Strike · Jay-em Q. Decierdo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<a class="back" href="https://jay-emdecierdo-cv.github.io/curriculum-vitae/#projects">◂ Back to CV</a>
+<button class="snd" id="snd" aria-pressed="true">Sound: on</button>
+<header class="sb"><div class="ct"><small>Counter-Terrorists · You</small><b id="ps">0</b></div><div class="mid"><small>Round</small><b id="rd">1</b><small>First to 5</small></div><div class="tt"><small>Terrorists · Bot</small><b id="bs">0</b></div></header>
+<div id="feed" aria-live="polite"></div>
+<main id="arena"><div class="floor"></div>
+<div class="slot"><div class="cube" id="cp"></div><span>YOU</span></div>
+<div class="center"><div id="cd" aria-live="assertive"></div><div id="msg" aria-live="polite">Choose your weapon</div></div>
+<div class="slot"><div class="cube b" id="cb"></div><span>BOT</span></div></main>
+<nav id="ch" aria-label="Choose weapon"></nav>
+<p class="hint">Keys: 1 / R grenade · 2 / P kevlar · 3 / S knife · Grenade breaks knife · Knife cuts kevlar · Kevlar absorbs grenade</p>
+<div id="end" hidden><div class="eb"><h2 id="et"></h2><p id="ep"></p><button id="again">Play again</button></div></div>
+<script src="js/app.js" defer></script>
+</body></html>
